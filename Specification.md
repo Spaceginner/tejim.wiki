@@ -62,6 +62,7 @@ while it isnt a requirement, just follow these:
 - start with an indentatino of 0 spaces (ie lack of it)
 - make key names descriptives (i hope this one was obvious)
 - follow same indentation within a block
+- put a newline after a dictionary
 
 and such, following those, do **not** do this:
 
@@ -70,7 +71,6 @@ and such, following those, do **not** do this:
  username =235235235
 password   =      jkfodsjiiko
            \random_dict
-
 aaaaaa !=
 hello commandeer!!!!!!!!!
 
